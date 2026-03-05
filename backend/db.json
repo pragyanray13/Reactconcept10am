@@ -1,0 +1,65 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "sundari",
+      "age": "22",
+      "email": "sundari@gmail.com",
+      "password": "123",
+      "dob": "21/09/2003",
+      "city": "bangalore",
+      "gender": "female"
+    },
+    {
+      "id": "80fd",
+      "username": "",
+      "age": "",
+      "email": "",
+      "password": "",
+      "dob": "",
+      "city": "",
+      "gender": ""
+    },
+    {
+      "id": "79b7",
+      "username": "Pragyan",
+      "age": "22",
+      "email": "pragyanr08@gmail.com",
+      "password": "123",
+      "dob": "2026-03-12",
+      "city": "Hyderabad",
+      "gender": "Female"
+    },
+    {
+      "id": "bb44",
+      "username": "",
+      "age": "",
+      "email": "",
+      "password": "",
+      "dob": "",
+      "city": "",
+      "gender": ""
+    },
+    {
+      "id": "526e",
+      "username": "",
+      "age": "",
+      "email": "",
+      "password": "",
+      "dob": "",
+      "city": "",
+      "gender": ""
+    },
+    {
+      "id": "b4c1",
+      "username": "",
+      "age": "",
+      "email": "",
+      "password": "",
+      "dob": "",
+      "city": "",
+      "gender": ""
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

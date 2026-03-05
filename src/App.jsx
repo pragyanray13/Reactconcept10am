@@ -19,6 +19,7 @@ import PropsDrilling from "./concepts/propsdrilling/PropsDrilling"
 import ContextApi from "./concepts/contextapi/ContextApi"
 import HOC from "./concepts/HOC/HOC"
 import ReactOptimization from "./concepts/optimization/ReactOptimization"
+import CrudOperation from "./concepts/crudoperation/CrudOperation"
 
 const App=()=>{
     return(       
@@ -28,7 +29,7 @@ const App=()=>{
         // <Icons_Implementation/>
         {/* <ReactFragments/> */}
         {/* <ListAndkeys/> */}
-        <HooksHome/>
+        {/* <HooksHome/> */}
         {/* <Uncontrolled/> */}
         {/* <UncontrollledTask1/> */}
         {/* <UncontrollledTask2/> */}
@@ -43,6 +44,7 @@ const App=()=>{
         {/* <ContextApi/> */}
         {/* <HOC/> */}
         {/* <ReactOptimization/> */}
+        <CrudOperation/>
         <ToastContainer />
         </div>
     )
